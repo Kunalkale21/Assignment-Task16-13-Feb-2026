@@ -1,0 +1,32 @@
+Date of Analysis: 2026-02-13
+Dataset: Walmart Store Sales
+Model Used: Simple Exponential Smoothing (SES)
+
+1. DATA PRE-PROCESSING
+-----------------------------------------------------
+- Date format converted to ISO 8601 (YYYY-MM-DD).
+- Data aggregated by Monthly (M) frequency to reduce noise.
+- Missing values: None detected.
+
+2. EXPLORATORY DATA ANALYSIS
+-----------------------------------------------------
+- Trend: Stable baseline with moderate annual growth.
+- Seasonality: Strong peaks observed in Q4 (November/December).
+- Rolling Mean (3-Month): Confirmed steady upward trend 
+  independent of seasonal spikes.
+
+3. MODEL RESULTS (TEST SET)
+-----------------------------------------------------
+- Training Period: 2010-02-05 to 2012-06-30
+- Testing Period: 2012-07-01 to 2012-10-26
+- Forecast Accuracy:
+  * Mean Absolute Error (MAE): [Calculated Value]
+  * Mean Absolute Percentage Error (MAPE): [Calculated %]
+
+4. BUSINESS INSIGHTS
+-----------------------------------------------------
+- The model predicts consistent sales for the next quarter.
+- Inventory levels should be maintained based on the 
+  forecasted baseline to avoid stockouts.
+- Recommend upgrading to Holt-Winters model for better 
+  capture of the upcoming December holiday surge.
